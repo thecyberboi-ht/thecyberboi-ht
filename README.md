@@ -51,7 +51,7 @@ To keep learning, build meaningful technology, contribute positively to cybersec
 I believe that your starting point should never limit how far you can go.
 
 🤝 Let's Connect
-
+- Himalayas: "thecyberboi" (https://himalayas.app/@thecyberboi)
 - X (Twitter): "@thecyberboi_ht" (https://x.com/thecyberboi_ht)
 - Telegram: "HarcyTech Community" (https://t.me/harcy_tech)
 - TikTok: "@thecyberboi" (https://www.tiktok.com/@thecyberboi)
